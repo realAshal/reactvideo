@@ -1,0 +1,59 @@
+.flip-wrapper {
+  width: 320px;
+  height: 420px;
+  perspective: 1200px;
+  margin: 20px auto;
+}
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.7s ease;
+}
+.flip-wrapper:hover .card {
+  transform: rotateY(180deg);
+}
+.face {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  backface-visibility: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+.front-face img,
+.back-face img.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.back-face {
+  transform: rotateY(180deg);
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  gap: 10px;
+}
+.socials {
+  display: flex;
+  gap: 12px;
+}
+.socials a {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+}
+.socials .facebook { background: #4267b2; }
+.socials .twitter { background: #1da1f2; }
+.socials .instagram { background: radial-gradient(circle at 30% 30%, #feda75,#d62976,#962fbf,#4f5bd5); }
+.socials .youtube { background: #ff0000; }

@@ -1,0 +1,23 @@
+.sidebar-container {
+  margin: 20px auto;
+  text-align: center;
+}
+.sidebar {
+  width: 200px;
+  background: #3e2093;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  border-radius: 6px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+.sidebar a {
+  padding: 10px;
+  text-decoration: none;
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+.sidebar a:hover {
+  background: #5029bc;
+}

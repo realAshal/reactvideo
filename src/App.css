@@ -1,0 +1,19 @@
+.App {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+.App h1 {
+  text-align: center;
+  color: #3e2093;
+}
+section {
+  margin: 50px 0;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 20px;
+}
+section h2 {
+  color: #5029bc;
+  margin-bottom: 15px;
+}

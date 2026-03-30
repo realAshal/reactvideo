@@ -1,0 +1,56 @@
+.contact-container {
+  width: 90%;
+  max-width: 900px;
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.contact-left {
+  flex: 1;
+  min-width: 220px;
+}
+.contact-left .details {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+.contact-left i {
+  font-size: 24px;
+  color: #3e2093;
+}
+.contact-right {
+  flex: 2;
+  min-width: 300px;
+}
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.contact-right input,
+.contact-right textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100%;
+}
+.contact-right button {
+  padding: 10px;
+  background: #3e2093;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.contact-right button:hover {
+  background: #5029bc;
+}
